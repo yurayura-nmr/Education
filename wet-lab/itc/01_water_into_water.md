@@ -2,7 +2,9 @@
 
 Before a real sample goes into the instrument, we inject **water into water**. Nothing binds and nothing is diluted, so there should be almost no heat. If you see large or irregular signals, the problem is in the instrument or in the handling (dirt, bubbles, leftover methanol), and it must be fixed first.
 
-**Time:** plan about 2 hours. The titration itself takes about 50 minutes after equilibration.
+> **Our instrument:** the automatic washing functions **do not work**. Do **not** use *Cell and Syringe Wash*, *Cell Water Rinse*, *Cell Buffer Rinse*, *Detergent Soak and Rinse* or *Syringe Wash*. We wash the **cell by hand** with the Hamilton syringe and the **titration syringe** with a workaround (both in step 3). **Syringe Fill** and **Dry Syringe** still work.
+
+**Time:** plan 2 to 2.5 hours. The titration itself takes about 50 minutes after equilibration.
 
 ## Safety and handling rules
 
@@ -17,9 +19,10 @@ Read these before you touch the instrument.
 
 ## What you need
 
-- Fresh Milli-Q water, about 5 mL, **degassed** and at room temperature
+- Fresh Milli-Q water, about 15 mL, **degassed** and at room temperature
+- Methanol, a small volume (50 µL per syringe wash)
 - Glass Hamilton loading syringe
-- 2 microcentrifuge or PCR tubes that fit the tube holder
+- About 8 PCR tubes that fit the tube holder
 - Pipette and tips
 - Lint-free wipes (Kimwipes)
 - A waste beaker
@@ -27,8 +30,8 @@ Read these before you touch the instrument.
 ## Overview
 
 1. Start the instrument
-2. Check the reference cell and the washing module
-3. Clean the sample cell and syringe
+2. Check the reference cell
+3. Wash the sample cell and syringe by hand
 4. Enter the method
 5. Fill the titration syringe
 6. Fill the sample cell
@@ -46,13 +49,9 @@ Read these before you touch the instrument.
 3. Start the software by double-clicking the **MicroCal iTC200** icon on the desktop.
 4. On the **Instrument Controls** tab, in the ITC control pane, set **Set Point** to **25 °C** and click **Set Jacket Temp**.
 
-## 2. Check the reference cell and the washing module
+## 2. Check the reference cell
 
-**Washing module**
-
-- The water and methanol bottles have enough liquid.
-- The waste bottle is not full.
-- Tubing is connected and not loose.
+First look at the washing module: **Syringe Fill** and **Dry Syringe** need it, so its tubing should be connected and not loose, and the waste bottle not full.
 
 **Reference cell** (the right-hand cell). It holds water and is usually refilled about once a week. If you do not know when it was last filled, refill it now:
 
@@ -64,12 +63,31 @@ Read these before you touch the instrument.
 6. Lift the tip to the cell port (just below the visible part of the port) and remove the excess.
 7. Put the reference cell plug back on.
 
-## 3. Clean the sample cell and syringe
+## 3. Wash the sample cell and syringe by hand
+
+### 3A. Sample cell (with the Hamilton syringe)
 
 The **sample cell** is the one that receives the titration syringe.
 
-- **If the automatic wash works:** insert the cell cleaning module into the sample cell, place the pipette in the wash/dry station, click **Cell and Syringe Wash** on the *Instrument Controls* tab, and follow the prompts (about 10 minutes). It washes the cell, then rinses and dries the syringe.
-- **If the syringe wash does not work** (for example, nothing arrives in the waste): rinse the cell with **Cell Water Rinse (Long)** and wash the syringe by hand, following [Manual syringe wash](02_manual_syringe_wash.md).
+1. Use the Hamilton syringe to remove all liquid from the sample cell. Discard it into the waste beaker.
+2. Fill the Hamilton syringe with about **300 µL** of fresh Milli-Q.
+3. Insert the needle gently until it touches the bottom, then raise it about **1 mm**.
+4. Inject until water reaches the top of the cell stem, then draw it up and push it back a few times to rinse.
+5. Remove all the water, including any left at the cell port, and discard it.
+6. Repeat steps 2 to 5 **10 times**.
+
+Do not scrape the cell, and never put methanol in it for this test.
+
+### 3B. Titration syringe (workaround)
+
+The full protocol, with the reasons, is in [Manual syringe wash](02_manual_syringe_wash.md). In short:
+
+1. Put **100 µL of Milli-Q** in a PCR tube, place it in the tube holder, click **Syringe Fill** and follow the prompts.
+2. Move the pipette to the **rest position** and put a Kimwipe under the needle tip.
+3. On the *Instrument Controls* tab, in the *Pipette* pane: click **Close Fill Port**, set **Distance** to **40 µL**, click **Dn**.
+4. Repeat steps 1 to 3 with fresh Milli-Q.
+5. Put **50 µL of methanol** in a PCR tube and load it with **Syringe Fill**. Do not expel it.
+6. Click **Dry Syringe** and follow the prompts (about 6 minutes).
 
 The syringe must be **completely dry** at the end. Leftover methanol gives large heats in this test.
 
@@ -145,13 +163,11 @@ Use **Zoom ±0.5** or **Zoom ±0.05** to look closely. If the baseline is far of
 
 ## 9. Clean up
 
-1. Take the pipette out of the cell, move it to the park position and attach the FPA.
-2. Seat the pipette firmly in the **wash/dry station**.
-3. Insert the cell cleaning module into the sample cell and push down until firmly seated.
-4. Click **Cell and Syringe Wash** and follow the prompts. (If the syringe wash is broken, do as in step 3 of this tutorial.)
-5. Remove the cleaning module and disconnect the FPA.
-6. Fill the sample cell with clean distilled water.
-7. If no more experiments are planned, close the software and switch off the instrument at the back.
+1. Take the pipette out of the cell and move it to the rest position.
+2. Wash the **sample cell** by hand (step 3A).
+3. Wash and dry the **titration syringe** (step 3B).
+4. Fill the sample cell with clean distilled water.
+5. If no more experiments are planned, close the software and switch off the instrument at the back.
 
 ## 10. Judge the result
 
@@ -171,10 +187,10 @@ The manual gives no exact limit for the peak size. Show the trace to your superv
 | What you see | Likely cause | What to do |
 |---|---|---|
 | Sharp spikes | Air bubbles in the cell | Degas the water, reload the cell carefully |
-| Baseline more than 1 µcal/s **below** the reference power | Sample cell underfilled, dirty, or has a bubble | Clean and reload the cell (at least 280 µL in the Hamilton syringe) |
+| Baseline more than 1 µcal/s **below** the reference power | Sample cell underfilled, dirty, or has a bubble | Wash the cell again (step 3A) and reload it (at least 280 µL in the Hamilton syringe) |
 | Baseline **above** the reference power | Reference cell underfilled | Refill the reference cell (step 2) |
-| Large peaks | Methanol left in the syringe, or water in cell and syringe not the same | Dry the syringe again, use the same Milli-Q for both, check the FPA for damage |
-| Uneven peaks, or baseline drifting strongly | Dirty cell | Run **Detergent Soak and Rinse (Long)** (about 40 min, ask first), then repeat the test |
+| Large peaks | Methanol left in the syringe, or water in cell and syringe not the same | Wash and dry the syringe again (step 3B), use the same Milli-Q for both, check the FPA for damage |
+| Uneven peaks, or baseline drifting strongly | Dirty cell | Repeat the cell wash (step 3A). If it still fails, ask your supervisor about a detergent clean: the automatic one does not work here |
 
 After a fix, **repeat the whole titration**. Only start a real sample after a water run passes.
 
@@ -185,7 +201,7 @@ Copy this into your lab notebook.
 - Date and operator:
 - File name:
 - Reference cell refilled today (yes / no):
-- Wash used (automatic / manual):
+- Cell and syringe washed by hand (yes / no):
 - Final baseline (µcal/s):
 - Peak size, injections 2 to 19:
 - Spikes or drift:
@@ -194,4 +210,4 @@ Copy this into your lab notebook.
 
 ## Reference
 
-MicroCal iTC200 System User Manual (MAN0560): sections 4.2 (software), 5.2 (creating a method), 5.3 (cleaning), 5.4 (loading and running), 6.1 (analysis in Origin), 7.2 (reference cell), 8 (troubleshooting).
+MicroCal iTC200 System User Manual (MAN0560): sections 4.2 (software), 5.2 (creating a method), 5.3.7 (dry syringe), 5.4 (loading and running), 6.1 (analysis in Origin), 7.2 (reference cell), 8 (troubleshooting).

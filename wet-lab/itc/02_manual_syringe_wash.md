@@ -7,6 +7,8 @@ This procedure reproduces that sequence by using the working Syringe Fill routin
 
 > **Status:** All steps (1 to 8) are tested on our instrument, including drying the methanol with Dry Syringe only.
 
+This covers the titration syringe only. The **cell** is washed by hand with the Hamilton syringe: see step 3A of the [water-into-water tutorial](01_water_into_water.md).
+
 ## What you need
 
 - Milli-Q water
@@ -62,7 +64,7 @@ Before running real samples after using this workaround:
 ## Notes
 
 - The official manual does not describe a manual wash. This procedure combines documented routines (Syringe Fill, Dry Syringe) with the documented plunger controls (Close Fill Port, Dn, Distance).
-- If **Dry Syringe** fails or does not leave the syringe dry, check the washing module vacuum line. The manual's *No flow during washing* table (section 8.10) lists loose tubing, a loose vacuum tube, a clogged bottle filter, or a clogged pump. Running **Cell Buffer Rinse (Short)** after tightening the vacuum tube is the manual's quick check.
+- If **Dry Syringe** fails or does not leave the syringe dry, check the washing module vacuum line. The manual's *No flow during washing* table (section 8.10) lists loose tubing, a loose vacuum tube, a clogged bottle filter, or a clogged pump. (The manual's quick check, Cell Buffer Rinse, cannot be used here because the automatic washes do not work.)
 - A syringe that is partly clogged will cause fill problems and bad data. The manual describes a brush-and-wire cleaning method in section 7.5.
 - Detergent cleaning of the syringe is only recommended by the manual for reverse titrations (protein in the syringe). It is not part of this procedure.
 
