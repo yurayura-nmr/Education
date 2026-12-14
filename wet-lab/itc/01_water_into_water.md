@@ -21,6 +21,7 @@ Read these before you touch the instrument.
 
 - Fresh Milli-Q water, about 15 mL, **degassed** and at room temperature
 - Methanol, a small volume (50 µL per syringe wash)
+- For a dirty cell only: **14% Decon 90** in deionized water, and gloves and eye protection
 - Glass Hamilton loading syringe
 - About 8 PCR tubes that fit the tube holder
 - Pipette and tips
@@ -77,6 +78,19 @@ The **sample cell** is the one that receives the titration syringe.
 6. Repeat steps 2 to 5 **10 times**.
 
 Do not scrape the cell, and never put methanol in it for this test.
+
+### Detergent wash (if the cell may be dirty)
+
+Use this if the baseline does not behave or a water run fails. The titration syringe must be **out of the cell**, and no run may be in progress. Wear gloves and eye protection.
+
+1. Remove all liquid from the sample cell with the Hamilton syringe.
+2. Load the cell with about **300 µL of 14% Decon 90**, filling it in the same way as in step 6.
+3. Leave it to soak for about **10 minutes**.
+4. Remove the detergent and discard it.
+5. Rinse the Hamilton syringe thoroughly with Milli-Q.
+6. Rinse the cell with fresh Milli-Q as in step 3A, but **at least 20 times**. No detergent or foam may remain.
+
+(The manual, section 7.1, gives the detergent and a brief soak followed by a water flush. The 10 minutes and 20 rinses are our working values. A 20% Contrad 70 solution is the equivalent.) Never put detergent in the titration syringe.
 
 ### 3B. Titration syringe (workaround)
 
@@ -161,6 +175,19 @@ What you want to see:
 
 Use **Zoom ±0.5** or **Zoom ±0.05** to look closely. If the baseline is far off or DP approaches zero, call your supervisor before continuing.
 
+### If DP does not reach the reference power
+
+Injections should only begin once DP has settled at the set value (the green number), here 10 µcal/s.
+
+- **Before you click Start**, DP may show a different value (we have seen 25). Check that **Reference Power** is 10, then judge DP after starting.
+- **DP is moving towards 10:** this is equilibration. Wait 10 to 15 minutes.
+- **DP levels off outside 9 to 11, or goes past 10 and keeps rising:** stop the run, take the pipette out of the cell and check:
+  1. **Reference cell:** an underfilled cell can give a baseline *above* the reference power. Refill it (step 2).
+  2. **Sample cell:** a dirty, underfilled or bubbly cell usually gives a baseline *below* it. Do the detergent wash (step 3), then reload (step 6).
+  3. **Pipette:** check that it is fully seated.
+
+A cell can look full and still be dirty or hold a small bubble. If none of this helps, tell your supervisor the DP value and whether it is steady or drifting.
+
 ## 9. Clean up
 
 1. Take the pipette out of the cell and move it to the rest position.
@@ -190,7 +217,7 @@ The manual gives no exact limit for the peak size. Show the trace to your superv
 | Baseline more than 1 µcal/s **below** the reference power | Sample cell underfilled, dirty, or has a bubble | Wash the cell again (step 3A) and reload it (at least 280 µL in the Hamilton syringe) |
 | Baseline **above** the reference power | Reference cell underfilled | Refill the reference cell (step 2) |
 | Large peaks | Methanol left in the syringe, or water in cell and syringe not the same | Wash and dry the syringe again (step 3B), use the same Milli-Q for both, check the FPA for damage |
-| Uneven peaks, or baseline drifting strongly | Dirty cell | Repeat the cell wash (step 3A). If it still fails, ask your supervisor about a detergent clean: the automatic one does not work here |
+| Uneven peaks, or baseline drifting strongly | Dirty cell | Do the detergent wash (step 3), then repeat the test |
 
 After a fix, **repeat the whole titration**. Only start a real sample after a water run passes.
 
