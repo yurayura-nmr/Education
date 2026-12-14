@@ -41,9 +41,9 @@ Read these before you touch the instrument.
 
 ## 1. Start the instrument
 
-1. Start the computer and log in to Windows.
+1. Start the computer (our instrument PC runs **Windows XP**).
 2. Turn on the iTC200 with the **power switch at the back**.
-3. Start the **MicroCal iTC200** software.
+3. Start the software by double-clicking the **MicroCal iTC200** icon on the desktop.
 4. On the **Instrument Controls** tab, in the ITC control pane, set **Set Point** to **25 °C** and click **Set Jacket Temp**.
 
 ## 2. Check the reference cell and the washing module
