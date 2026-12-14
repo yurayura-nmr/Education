@@ -45,8 +45,8 @@ Read these before you touch the instrument.
 ## 1. Start the instrument
 
 1. Start the computer (our instrument PC runs **Windows XP**).
-2. Turn on the iTC200 with the **power switch at the back**.
-3. Start the software by double-clicking the **MicroCal iTC200** icon on the desktop.
+2. Turn on the iTC200. The **power switch is at the back of the instrument, on the left side**. It must be on **before** you open the software.
+3. Then start the software by double-clicking the **MicroCal iTC200** icon on the Windows XP desktop. If you opened it before switching the instrument on, close it and open it again.
 4. On the **Instrument Controls** tab, in the ITC control pane, set **Set Point** to **25 °C** and click **Set Jacket Temp**.
 
 ## 2. Check the reference cell
@@ -167,7 +167,7 @@ Use **Zoom ±0.5** or **Zoom ±0.05** to look closely. If the baseline is far of
 2. Wash the **sample cell** by hand (step 3A).
 3. Wash and dry the **titration syringe** (step 3B).
 4. Fill the sample cell with clean distilled water.
-5. If no more experiments are planned, close the software and switch off the instrument at the back.
+5. If no more experiments are planned, close the software and switch off the instrument (back, left side).
 
 ## 10. Judge the result
 
