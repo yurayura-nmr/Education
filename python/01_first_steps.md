@@ -10,7 +10,7 @@ This tutorial is designed for **medical students with no prior programming exper
 
 ## **1. Setting Up Python**  
 
-First, make sure you have Python installed. The easiest way is to use [Anaconda](https://www.anaconda.com/products/distribution) (see [installation guide](anaconda_basics.md)).  
+First, make sure you have Python installed. The easiest way is to use [Anaconda](https://www.anaconda.com/products/distribution) (see [installation guide](../basics/01_install_anaconda_and_unix.md)).  
 
 To check if Python is installed, open a terminal and type:  
 

@@ -1,10 +1,10 @@
 # Assigning the Carbonyl Carbons (i-1)
 
-In Lesson 7 you loaded the HNCO into CCPN and confirmed that the referencing worked. Now we start the **actual assignment work**: we assign a few carbonyl carbons.
+In Lesson 8 you loaded the HNCO into CCPN and confirmed that the referencing worked. Now we start the **actual assignment work**: we assign a few carbonyl carbons.
 
 > **Remember:** In an HNCO, the <sup>1</sup>H<sup>N</sup> and <sup>15</sup>N of a peak belong to amino acid **i**, but the <sup>13</sup>C' belongs to the **previous** amino acid, **i-1**. So for every root resonance in the HSQC, the HNCO gives us the carbonyl carbon of its **preceding neighbor**.
 
-> **Before you start:** You need the windows from Lesson 7 (the HSQC window and the strip window **`CO`**), and your HSQC must be peak picked with the root resonances prepared.
+> **Before you start:** You need the windows from Lessons 7 and 8 (the HSQC window and the strip window **`CO`**), and your HSQC must be peak picked with the root resonances prepared.
 
 ---
 

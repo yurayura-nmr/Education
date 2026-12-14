@@ -51,11 +51,11 @@ This procedure reproduces that sequence by using the working Syringe Fill routin
 7. **Run Dry Syringe.** Methanol is volatile, so the plunger commands do not need to be used to expel it. Click **Dry Syringe** on the *Instrument Controls* tab and follow the on-screen prompts. The washing module pulls a vacuum through the syringe for about 5.8 minutes.
 8. The manual describes this routine as intended for a syringe that has been cleaned manually and left with methanol in it. The result can be checked visually by moving the plunger up and down (**Up** / **Dn** in the *Pipette* control pane).
 
-## (Optional) Verification
+## Verification
 
 Before running real samples after using this workaround:
 
-1. Do a **water-into-water titration** (Milli-Q in the cell and in the syringe).
+1. Do a [water-into-water test titration](01_water_into_water.md).
 2. Check that the baseline is flat and the injection heats are small and consistent.
 3. Large or persistent offsets, or a drifting baseline, suggest **leftover methanol** (dry longer) or **carryover** (add another Milli-Q rinse).
 

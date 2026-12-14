@@ -1,10 +1,10 @@
 # The CBCAcoNH: Assigning Cα and Cβ (i-1)
 
-In Lesson 8 you assigned carbonyl carbons from the HNCO. Now we do the same with the **CBCAcoNH**, which gives us the **Cα and Cβ of the previous residue (i-1)**.
+In Lesson 9 you assigned carbonyl carbons from the HNCO. Now we do the same with the **CBCAcoNH**, which gives us the **Cα and Cβ of the previous residue (i-1)**.
 
 > **Remember:** In a CBCAcoNH, the <sup>1</sup>H<sup>N</sup> and <sup>15</sup>N of a peak belong to amino acid **i**, but the <sup>13</sup>Cα and <sup>13</sup>Cβ belong to the **previous** amino acid, **i-1**. This is the same logic as the HNCO, with one difference: **every root resonance now gives you two peaks** (Cα and Cβ) instead of one.
 
-> **Before you start:** You need your processed CBCAcoNH, loaded into CCPN with the correct type synonym (as in Lesson 7), the HSQC window, and the peak list of root resonances.
+> **Before you start:** You need your processed CBCAcoNH, loaded into CCPN with the correct type synonym (as in Lesson 8), the HSQC window, and the peak list of root resonances.
 
 ---
 
@@ -29,7 +29,7 @@ The Cα and Cβ shifts are in a **completely different range** than the carbonyl
 
 ## 2. Navigate Automatically
 
-Same as in Lesson 8:
+Same as in Lesson 9:
 
 1. Open the **peak list** and choose the **HSQC**.
 2. Tick **Find Peak** and check that the window is your HSQC window.
@@ -100,7 +100,7 @@ Go through the peak list and repeat for the next root resonance:
 
 Assign **as many i-1 Cα and Cβ as you can**.
 
-> **Use the carbonyl as a cross-check:** the HNCO gave you the C' of the same i-1 residue. If you can already tell the identity of residue i-1 from the Cα/Cβ pattern (Gly, Ala, Ser/Thr), check that it fits with the sequence and with what you assigned in Lesson 8.
+> **Use the carbonyl as a cross-check:** the HNCO gave you the C' of the same i-1 residue. If you can already tell the identity of residue i-1 from the Cα/Cβ pattern (Gly, Ala, Ser/Thr), check that it fits with the sequence and with what you assigned in Lesson 9.
 
 > **Look out for prolines:** proline has no amide proton, so it never appears as a root resonance. But it can be the i-1 residue, so its Cα/Cβ show up in the strip of the residue **following** the proline.
 
