@@ -18,8 +18,8 @@ In this first part of the lesson we download both scripts and adapt the conversi
 Go into your HNCO experiment folder (the one containing `ser` and `acqus`) and download both scripts from the course GitHub repository:
 
 ```
-wget https://raw.githubusercontent.com/yurayura-nmr/nmrpipe-scripts/main/co/hnco/fid_hnco.com
-wget https://raw.githubusercontent.com/yurayura-nmr/nmrpipe-scripts/main/co/hnco/ft_hnco.com
+wget https://raw.githubusercontent.com/yurayura-nmr/education/main/nmr/scripts/co/hnco/fid_hnco.com
+wget https://raw.githubusercontent.com/yurayura-nmr/education/main/nmr/scripts/co/hnco/ft_hnco.com
 ```
 
 > **Note:** As before, use the **raw** link (`raw.githubusercontent.com/...`), not the normal GitHub page link.

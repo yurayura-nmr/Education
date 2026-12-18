@@ -44,7 +44,7 @@ The `-r` flag means *recursive*: it copies the folder **and everything inside it
 `wget` downloads a file from the internet directly into your current directory. We use it to get the processing scripts from the course GitHub repository:
 
 ```
-wget https://raw.githubusercontent.com/yurayura-nmr/nmrpipe-scripts/main/fidft_hqsc.com
+wget -O fidft_hqsc.com https://raw.githubusercontent.com/yurayura-nmr/education/main/nmr/scripts/hsqc/fidft_nhsqc.com
 ```
 
 > **Note:** Use the **raw** file link (`raw.githubusercontent.com/...`), not the normal GitHub page link. Otherwise you will download an HTML web page instead of the script.

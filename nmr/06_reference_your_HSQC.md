@@ -36,7 +36,7 @@ ls
 ## 2. Download `dss.py`: `wget`
 
 ```
-wget https://raw.githubusercontent.com/yurayura-nmr/nmrpipe-scripts/main/dss_1d/dss.py
+wget https://raw.githubusercontent.com/yurayura-nmr/education/main/nmr/scripts/dss_1d/dss.py
 ```
 
 > **Note:** As always, use the **raw** link, not the normal GitHub page link.

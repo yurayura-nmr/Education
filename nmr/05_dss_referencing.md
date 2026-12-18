@@ -35,7 +35,7 @@ You should see the raw data files, such as `fid` and `acqus`.
 ## 2. Download the Processing Script: `wget`
 
 ```
-wget https://raw.githubusercontent.com/yurayura-nmr/nmrpipe-scripts/main/dss_1d/fidft_dss.com
+wget https://raw.githubusercontent.com/yurayura-nmr/education/main/nmr/scripts/dss_1d/fidft_dss.com
 chmod +x fidft_dss.com
 ```
 

@@ -1,4 +1,4 @@
-# MedSciLearn
+# Education
 
 Practical, step-by-step tutorials for students starting out in medical and life science research. No prior programming experience is assumed.
 
@@ -22,7 +22,7 @@ Practical, step-by-step tutorials for students starting out in medical and life 
 
 ## NMR: processing and assignment (NMRPipe, CCPN)
 
-Follow these in order.
+Follow these in order. The processing scripts these lessons download live in [`nmr/scripts`](nmr/scripts) (merged from the former `nmrpipe-scripts` repo).
 
 | Lesson | Topic |
 |---|---|
