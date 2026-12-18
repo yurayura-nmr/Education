@@ -6,6 +6,10 @@ This is the cleaning method from the iTC200 manual (MAN0560), section 7.5. You *
 
 > **Do not load detergent through the instrument's Syringe Fill routine.** Our washing module is out of service, so there is no way to rinse it out again. Clean the removed syringe by hand as described here.
 
+## Try this first: hot water
+
+If the residue is **dried buffer salt** (white flakes), **hot Milli-Q water** may be enough. In our lab this cleared the flakes, so try it before removing the syringe. Run the usual Syringe Fill rinses from the [manual syringe wash](02_manual_syringe_wash.md) with hot water instead of room-temperature water, and use more rinses than usual. Use **hot tap-hot, not boiling** water, and let a tube of it cool a little if it is steaming. This is our own experience, not a step from the manual. If flakes remain, or the fills or baseline are still bad, continue below.
+
 ## What you need
 
 - Soft-grip tweezers
