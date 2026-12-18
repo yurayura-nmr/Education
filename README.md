@@ -39,6 +39,10 @@ Follow these in order. The processing scripts these lessons download live in [`n
 | 9 | [Carbonyl assignment from the HNCO](nmr/09_carbonyl_assignment_from_HNCO.md) |
 | 10 | [Assigning Cα and Cβ](nmr/10_assigning_CaCb.md) |
 
+## NMR: pulse programs
+
+Bruker pulse programs (F1F2-selective experiments, R2 and R1ρ relaxation dispersion, B1 calibration) and the NMR setup spreadsheet are in [`nmr/pulse_programs`](nmr/pulse_programs).
+
 ## Structural biology and simulation
 
 - [Electrostatic surfaces with APBS and PyMOL](structure/01_electrostatics_with_apbs.md)
