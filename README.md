@@ -12,6 +12,7 @@ Practical, step-by-step tutorials for students starting out in medical and life 
 
 1. [Water-into-water test titration](wet-lab/itc/01_water_into_water.md): run this before any real sample
 2. [Manual syringe wash](wet-lab/itc/02_manual_syringe_wash.md): workaround if the automatic wash fails
+3. [Syringe detergent cleaning](wet-lab/itc/03_syringe_detergent_cleaning.md): remove the syringe and clean it with brush, detergent and wire (flakes, residue)
 
 ## Python
 

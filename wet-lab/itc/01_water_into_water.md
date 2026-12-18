@@ -90,7 +90,7 @@ Use this if the baseline does not behave or a water run fails. The titration syr
 5. Rinse the Hamilton syringe thoroughly with Milli-Q.
 6. Rinse the cell with fresh Milli-Q as in step 3A, but **at least 20 times**. No detergent or foam may remain.
 
-(The manual, section 7.1, gives the detergent and a brief soak followed by a water flush. The 10 minutes and 20 rinses are our working values. A 20% Contrad 70 solution is the equivalent.) Never put detergent in the titration syringe.
+(The manual, section 7.1, gives the detergent and a brief soak followed by a water flush. The 10 minutes and 20 rinses are our working values. A 20% Contrad 70 solution is the equivalent.) Do not load detergent into the titration syringe through the instrument; for a dirty syringe, remove it and follow the [syringe detergent cleaning](03_syringe_detergent_cleaning.md).
 
 ### 3B. Titration syringe (workaround)
 

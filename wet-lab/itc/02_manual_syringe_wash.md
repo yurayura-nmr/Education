@@ -66,7 +66,7 @@ Before running real samples after using this workaround:
 - The official manual does not describe a manual wash. This procedure combines documented routines (Syringe Fill, Dry Syringe) with the documented plunger controls (Close Fill Port, Dn, Distance).
 - If **Dry Syringe** fails or does not leave the syringe dry, check the washing module vacuum line. The manual's *No flow during washing* table (section 8.10) lists loose tubing, a loose vacuum tube, a clogged bottle filter, or a clogged pump. (The manual's quick check, Cell Buffer Rinse, cannot be used here because the automatic washes do not work.)
 - A syringe that is partly clogged will cause fill problems and bad data. The manual describes a brush-and-wire cleaning method in section 7.5.
-- Detergent cleaning of the syringe is only recommended by the manual for reverse titrations (protein in the syringe). It is not part of this procedure.
+- Detergent cleaning of the syringe is not part of this procedure. If the syringe has white flakes or residue, or fills are poor, remove it and follow [Cleaning the titration syringe](03_syringe_detergent_cleaning.md) (manual section 7.5: brush, detergent, wire).
 
 ## Reference
 
